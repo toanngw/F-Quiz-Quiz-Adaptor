@@ -2,6 +2,9 @@ package com.example.quiz_adaptor.mapper;
 
 import com.example.quiz_adaptor.domain.*;
 import com.example.quiz_adaptor.entity.*;
+import com.example.quiz_adaptor.util.enums.QuizDifficulty;
+import com.example.quiz_adaptor.util.enums.QuizStatus;
+import com.example.quiz_adaptor.util.enums.QuizType;
 import org.springframework.stereotype.Component;
 
 import java.util.stream.Collectors;

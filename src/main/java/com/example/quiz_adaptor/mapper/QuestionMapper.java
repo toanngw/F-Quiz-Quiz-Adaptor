@@ -1,5 +1,7 @@
 package com.example.quiz_adaptor.mapper;
 
+import com.example.quiz_adaptor.util.enums.QuestionStatus;
+import com.example.quiz_adaptor.util.enums.QuestionType;
 import com.example.quiz_adaptor.domain.*;
 import com.example.quiz_adaptor.entity.*;
 import org.springframework.stereotype.Component;

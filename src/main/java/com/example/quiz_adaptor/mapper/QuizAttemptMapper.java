@@ -2,6 +2,7 @@ package com.example.quiz_adaptor.mapper;
 
 import com.example.quiz_adaptor.domain.*;
 import com.example.quiz_adaptor.entity.*;
+import com.example.quiz_adaptor.util.enums.AttemptStatus;
 import org.springframework.stereotype.Component;
 
 @Component
